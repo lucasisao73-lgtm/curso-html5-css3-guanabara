@@ -7,6 +7,7 @@ Repositório dedicado ao armazenamento de exercícios, desafios e projetos prát
 - [ ] **Módulo 2:** Psicologia das cores, tipografia, seletores personalizados e modelo de caixas (Box Model).
 - [ ] **Módulo 3:** Versionamento com Git/GitHub, imagens de fundo e tabelas.
 - [ ] **Módulo 4:** Iframes, formulários e Media Queries (responsividade).
+- [ ] **Módulo 5:** Flexbox, Grid Layout, Projeto final.
 
 ## Desafios em Destaque (Módulo 1)
 * **Desafio 05 — Perfil Social:** Página de apresentação pessoal com links externos.
