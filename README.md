@@ -17,7 +17,7 @@ Repositório dedicado ao armazenamento de exercícios, desafios e projetos prát
 
 ### Módulo 2
 - **[Desafio 10 — Projeto Android](./modulo-02/desafios/d010):** Site completo sobre a história do mascote Bugdroid, aplicando semântica HTML5, variáveis CSS (`:root`), fontes customizadas (`@font-face` e Google Fonts), imagens adaptáveis (`<picture>`) e vídeo responsivo.
-- **Exercícios de Destaque ([`ex016`](./modulo-02/ex016) e [`ex021`](./modulo-02/ex021)):** Aplicação prática de paleta de cores harmônica, degradês, sombras e estruturação de layout com *Grouping Tags*.
+- **Exercícios de Destaque ([`ex016`](./modulo-02/exercicios/ex016) e [`ex021`](./modulo-02/exercicios/ex021)):** Aplicação prática de paleta de cores harmônica, degradês, sombras e estruturação de layout com *Grouping Tags*.
   
 ## Tecnologias Utilizadas
 * HTML5
