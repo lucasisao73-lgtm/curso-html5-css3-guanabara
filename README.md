@@ -9,9 +9,15 @@ Repositório dedicado ao armazenamento de exercícios, desafios e projetos prát
 - [ ] **Módulo 4:** Iframes, formulários e Media Queries (responsividade).
 - [ ] **Módulo 5:** Flexbox, Grid Layout, Projeto final.
 
-## Desafios em Destaque (Módulo 1)
-* **Desafio 05 — Perfil Social:** Página de apresentação pessoal com links externos.
-* **Desafio 09 — Portal de Vídeos:** Navegação entre múltiplas páginas com incorporação de vídeos externos.
+## Desafios e Projetos em Destaque
+
+### Módulo 1
+- **Desafio 05 — Perfil Social:** Página de apresentação pessoal com links externos.
+- **Desafio 09 — Portal de Vídeos:** Navegação entre múltiplas páginas com incorporação de vídeos externos.
+
+### Módulo 2
+- **Desafio 10 — Projeto Android:** Site completo sobre a história do mascote Bugdroid, aplicando semântica HTML5, variáveis CSS (`:root`), fontes customizadas (`@font-face` e Google Fonts), imagens adaptáveis (`<picture>`) e vídeo responsivo.
+- **Exercícios de Destaque (`ex016` e `ex021`):** Aplicação prática de paleta de cores harmônica, degradês, sombras e estruturação de layout com *Grouping Tags*.
 
 ## Tecnologias Utilizadas
 * HTML5
